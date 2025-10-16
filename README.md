@@ -4,7 +4,7 @@ A Go/Gin API that returns profile information with dynamic cat facts.
 
 ## Requirements
 
-- Go 1.21+  # Fixed version (1.25 isn't out yet)
+- Go 1.25+
 - Internet connection (for Cat Facts API)
 
 ## Setup
